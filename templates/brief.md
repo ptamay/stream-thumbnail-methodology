@@ -1,0 +1,21 @@
+# Briefing — [Jogo / live]
+
+- Data:
+- Jogo e edição:
+- Tipo de conteúdo: live
+- Contexto da transmissão:
+- Restrições de spoilers:
+- Personagens reais selecionados:
+- Referências de personagens (URLs/origem):
+- Referência de arte oficial ou captura própria:
+- Fonte do logotipo oficial:
+- Condições de uso dos assets:
+- Características visuais a preservar:
+- Conceito (personagem / atmosfera / narrativa / outro):
+- Composição e ponto focal:
+- Textos necessários:
+- Paleta:
+- Elementos a evitar:
+- Variações propostas:
+- Limitações / decisões não aprovadas:
+- Prompt efetivamente utilizado (se houver):
