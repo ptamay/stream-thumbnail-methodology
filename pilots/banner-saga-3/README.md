@@ -16,6 +16,7 @@ O usuário reenviou a segunda imagem e retificou: "Retifico que a segunda imagem
 - Identificador: BS3-R02-V02.
 - Descrição para identificação: quatro personagens em primeiro plano à esquerda; logotipo sobre bandeira vermelha no alto à direita; indicador LIVE vermelho e creme abaixo do título; montanhas nevadas e caravana ao fundo.
 - Arquivo de referência a arquivar: `approved.webp` (imagem reenviada pelo usuário na conversa).
+- Referência local verificada: WEBP, 1672×941, 194528 bytes; SHA-256: `58d8cc40eb6b83ad26dc8e703f97949456ba297125b52e49a2446c150da8de3a`.
 - Estado do arquivo: pendente de inclusão no repositório. Aprovação visual confirmada; não implica verificação de autenticidade, métricas ou homologação universal do selo LIVE.
 
 ## Aprendizados
